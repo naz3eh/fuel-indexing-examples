@@ -1,0 +1,1 @@
+export const MAINNET_GRAPHQL_URL = "https://mainnet.fuel.network/v1/graphql";
